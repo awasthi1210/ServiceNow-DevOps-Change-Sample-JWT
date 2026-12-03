@@ -249,7 +249,7 @@ jobs:
 
   change:
     name: Change Request
-    needs: test
+    needs: sonarScan
     runs-on: ubuntu-latest
     steps:     
       - name: ServiceNow DevOps Change Attributes
