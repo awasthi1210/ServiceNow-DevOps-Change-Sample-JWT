@@ -266,21 +266,21 @@ jobs:
           interval: '100'
           timeout: '3600'
           run: sleep 20
-          deployment-gate: '{"environment":"prod","jobId":"deploy","jobName":"Deploy"}'
+          # deployment-gate: '{"environment":"prod","jobId":"deploy","jobName":"Deploy"}'
           # setCloseCode":"true"
          
-  deploy:
-    name: Deploy
-    needs: change
-    runs-on: ubuntu-latest
-    environment: prod
-    steps:
-      - name: Run deployment scripts
-        run: echo Completed Deployment. 
+  # deploy:
+  #   name: Deploy
+  #   needs: change
+  #   runs-on: ubuntu-latest
+  #   environment: prod
+  #   steps:
+  #     - name: Run deployment scripts
+  #       run: echo Completed Deployment. 
 
   getchange:
     # jobs that  must complete successfully before this job will run
-    needs: deploy
+    needs: change
     # type of machine to run the job on
     runs-on: ubuntu-latest
     if: always()
