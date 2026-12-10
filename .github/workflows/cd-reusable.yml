@@ -100,7 +100,7 @@ jobs:
   change:
     name: Change
     needs: registerArtifact
-    uses: ./.github/workflows/change-reusable.yml
+    uses: ./.github/workflows/change-reusable.yaml
     secrets: inherit
           # setCloseCode":"true"
          
