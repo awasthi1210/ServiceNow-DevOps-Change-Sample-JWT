@@ -248,7 +248,7 @@ jobs:
   #         run: sleep 20
 
   change:
-    name: Change$Request
+    name: Change Request
     needs: test
     runs-on: ubuntu-latest
     steps:     
